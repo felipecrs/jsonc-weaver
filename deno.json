@@ -25,7 +25,7 @@
     "@std/fs": "jsr:@std/fs@^1.0.24",
     "@std/testing": "jsr:@std/testing@^1.0.19",
     "semantic-release": "npm:semantic-release@^25.0.8",
-    "@sebbo2002/semantic-release-jsr": "npm:@sebbo2002/semantic-release-jsr@^4.0.2",
+    "@sebbo2002/semantic-release-jsr": "npm:@sebbo2002/semantic-release-jsr@^5.0.0",
     "conventional-changelog-conventionalcommits": "npm:conventional-changelog-conventionalcommits@^10.2.1"
   },
   "minimumDependencyAge": {
